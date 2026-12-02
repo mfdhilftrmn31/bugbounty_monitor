@@ -4408,5 +4408,12 @@
     "url": "https://hackerone.com/northerntechhq",
     "bounty": true,
     "reward": "Severity: critical | Response: 100% | Scopes: 5"
+  },
+  "h1_corporatetools": {
+    "name": "Corporate Tools",
+    "platform": "HackerOne",
+    "url": "https://hackerone.com/corporatetools",
+    "bounty": true,
+    "reward": "Severity: critical | Response: 97% | Scopes: 99"
   }
 }
