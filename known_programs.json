@@ -4415,5 +4415,12 @@
     "url": "https://hackerone.com/corporatetools",
     "bounty": true,
     "reward": "Severity: critical | Response: 97% | Scopes: 99"
+  },
+  "h1_spacexsi": {
+    "name": "X / xAI",
+    "platform": "HackerOne",
+    "url": "https://hackerone.com/spacexsi",
+    "bounty": true,
+    "reward": "Severity: critical | Response: 85% | Scopes: 32"
   }
 }
