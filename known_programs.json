@@ -4429,5 +4429,12 @@
     "url": "https://hackerone.com/omise",
     "bounty": true,
     "reward": "Severity: critical | Response: 100% | Scopes: 7"
+  },
+  "inti_saltohomesolutions": {
+    "name": "Salto Home Solutions",
+    "platform": "Intigriti",
+    "url": "https://www.intigriti.com/programs/saltosystems/saltohomesolutions/detail",
+    "bounty": true,
+    "reward": "5\u20132,000 EUR"
   }
 }
