@@ -4436,5 +4436,12 @@
     "url": "https://www.intigriti.com/programs/saltosystems/saltohomesolutions/detail",
     "bounty": true,
     "reward": "5\u20132,000 EUR"
+  },
+  "bc_capableforconfluence-market": {
+    "name": "Capable for Confluence Managed Bug Bounty Engagement",
+    "platform": "Bugcrowd",
+    "url": "https://bugcrowd.com/engagements/capableforconfluence-market",
+    "bounty": true,
+    "reward": "Up to $1,500 | Managed"
   }
 }
