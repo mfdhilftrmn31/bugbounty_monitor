@@ -4450,5 +4450,12 @@
     "url": "https://www.intigriti.com/programs/hostinger/hostingersprintprogrampov/detail",
     "bounty": true,
     "reward": "100\u201325,000 USD"
+  },
+  "bc_skinclub-public": {
+    "name": "Skin.Club Managed Public Bug Bounty Engagement",
+    "platform": "Bugcrowd",
+    "url": "https://bugcrowd.com/engagements/skinclub-public",
+    "bounty": true,
+    "reward": "Up to $3,000 | Managed"
   }
 }
